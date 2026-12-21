@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyBuddy — Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">STUDYBUDDY</p>
+        <h1>Plan less.<br />Learn more.</h1>
+        <p class="subtitle">Organise study tasks, track progress, and focus with a built-in Pomodoro timer.</p>
+      </div>
+      <section class="timer-card" aria-label="Pomodoro timer">
+        <p class="timer-label">Focus timer</p>
+        <div id="timer" class="timer">25:00</div>
+        <div class="timer-actions">
+          <button id="startTimer" type="button">Start</button>
+          <button id="resetTimer" type="button" class="secondary">Reset</button>
+        </div>
+      </section>
+    </header>
+
+    <section class="stats" aria-label="Study progress">
+      <article><strong id="totalCount">0</strong><span>Total tasks</span></article>
+      <article><strong id="doneCount">0</strong><span>Completed</span></article>
+      <article><strong id="progressText">0%</strong><span>Progress</span></article>
+      <div class="progress-wrap" aria-hidden="true"><div id="progressBar"></div></div>
+    </section>
+
+    <section class="panel">
+      <h2>Add a study task</h2>
+      <form id="taskForm">
+        <label>
+          Task
+          <input id="taskInput" type="text" placeholder="e.g. Revise JavaScript arrays" required />
+        </label>
+        <label>
+          Subject
+          <input id="subjectInput" type="text" placeholder="e.g. Web Development" required />
+        </label>
+        <label>
+          Priority
+          <select id="priorityInput">
+            <option>Medium</option>
+            <option>High</option>
+            <option>Low</option>
+          </select>
+        </label>
+        <label>
+          Due date
+          <input id="dateInput" type="date" required />
+        </label>
+        <button type="submit">Add task</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="list-header">
+        <h2>Your study plan</h2>
+        <select id="filterSelect" aria-label="Filter tasks">
+          <option value="all">All tasks</option>
+          <option value="pending">Pending</option>
+          <option value="done">Completed</option>
+          <option value="High">High priority</option>
+        </select>
+      </div>
+      <ul id="taskList" class="task-list"></ul>
+      <p id="emptyState" class="empty">No tasks here yet. Add your first study task above.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
