@@ -51,6 +51,6 @@ studybuddy-smart-study-planner/
 
 ## Author
 
-**Joshitha**
+**Joshitha Varshini S**
 
 Built as a student productivity project and a step towards participating in hackathons and building useful software.
