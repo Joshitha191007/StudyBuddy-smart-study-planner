@@ -2,6 +2,9 @@
 
 StudyBuddy is a simple web application that helps students organise study tasks, prioritise important work, track progress, and stay focused using a built-in Pomodoro timer.
 
+## Live Demo
+   - https://joshitha191007.github.io/StudyBuddy-smart-study-planner/
+
 ## Features
 
 - Add study tasks with subject, priority, and due date
